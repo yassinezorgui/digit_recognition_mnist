@@ -92,12 +92,3 @@ This project includes a `LICENSE` file in the repository root. Refer to it for l
 ## Acknowledgements
 
 - Based on the MNIST dataset and common Keras/TensorFlow example pipelines.
-
----
-
-If you'd like, I can also:
-
-- add a short README inside `web_app/` specifically for running and deploying only the web app,
-- add a small example script that sends an image to the app's prediction endpoint.
-
-If you want either of those, tell me which and I'll add them next.
